@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.citehere/citehere",
+  "title": "CiteHere",
+  "description": "Audit SEO and AI crawler access, track AI citations, and research competitor keywords.",
+  "version": "1.0.0",
+  "websiteUrl": "https://citehere.com/mcp/",
+  "icons": [
+    { "src": "https://citehere.com/citehere-logo.png", "mimeType": "image/png", "sizes": ["256x256"] }
+  ],
+  "remotes": [
+    { "type": "streamable-http", "url": "https://citehere.com/api/v1/geo/mcp" }
+  ]
+}

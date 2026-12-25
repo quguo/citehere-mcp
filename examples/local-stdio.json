@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "citehere-local": {
+      "command": "citehere",
+      "args": [
+        "mcp"
+      ]
+    }
+  }
+}
